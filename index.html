@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VR Mimet Boat — Explore the Void</title>
+  <meta name="description" content="VR Mimet Boat — interactive VR demo and info hub about virtual boat experiments." />
+  <meta name="author" content="VR Mimet Boat" />
+  <meta property="og:title" content="VR Mimet Boat" />
+  <meta property="og:description" content="Explore the VR Mimet Boat demo and resources." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>VR Mimet Boat</h1>
+      <p class="lead">Demo WebXR / WebGL sederhana — memodelkan gerak perahu dalam lingkungan virtual.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Live demo (WebGL)</h2>
+      <p>Di bawah ini ada kanvas WebGL ringan yang menggunakan <code>three.js</code> — ini starter yang dapat dikembangkan jadi WebXR.</p>
+      <div id="canvas-wrap">
+        <canvas id="demoCanvas"></canvas>
+      </div>
+      <p><button id="btn-toggle">Toggle VR-style Motion</button></p>
+      <hr/>
+      <h3>About</h3>
+      <p>VR Mimet Boat adalah proyek konsep yang mencoba meniru gerak perahu dan sensasi gelombang dalam VR untuk eksperimen visual dan UX.</p>
+
+      <h3>Files included</h3>
+      <ul>
+        <li><code>index.html</code> — halaman utama</li>
+        <li><code>style.css</code> — styling dasar</li>
+        <li><code>js/demo.js</code> — three.js starter (uses CDN)</li>
+        <li><code>sitemap.xml</code> &amp; <code>robots.txt</code></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Deploy</h2>
+      <p>Lihat <code>README.md</code> untuk langkah cepat deploy ke GitHub Pages dan submit sitemap ke Google Search Console.</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> VR Mimet Boat — Built by Kapten Kirto
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://unpkg.com/three@0.155.0/build/three.min.js"></script>
+  <script src="js/demo.js"></script>
+</body>
+</html>
